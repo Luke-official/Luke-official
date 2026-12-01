@@ -24,31 +24,4 @@
 
 </div>
 
-<br>
 
-<h3 align="center">🛠️ My Tech Stack & Tools</h3>
-
-<p align="center"><b>Frontend & Build Tools (My Bread & Butter)</b></p>
-<div align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,svelte,angular,css,sass,tailwind,vite,vitest,webpack,gulp&theme=dark" alt="Frontend"/>
-  </a>
-</div>
-
-<br>
-
-<p align="center"><b>Backend & Databases (The "Other Stuff")</b></p>
-<div align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,php,laravel,mongodb,postgres,prisma&theme=dark" alt="Backend and DBs"/>
-  </a>
-</div>
-
-<br>
-
-<p align="center"><b>DevOps, Tools & Workflow (Product & Vision)</b></p>
-<div align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=linux,git,github,gitlab,npm,figma,notion&theme=dark" alt="Tools"/>
-  </a>
-</div>
